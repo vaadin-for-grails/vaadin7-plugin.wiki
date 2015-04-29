@@ -1,5 +1,1 @@
-# Vaadin Core Plugin Wiki
-
-## Topics
-
-* [[Navigation API|navigation-api]]
+# Vaadin 7 Plugin Wiki
